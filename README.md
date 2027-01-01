@@ -1,4 +1,4 @@
-# MIT-MakerPortfolio-Links
+# MakerPortfolio-Links
 all the links for my portfolio
 
 ## 3D Rendering Engine
